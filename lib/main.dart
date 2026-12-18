@@ -60,6 +60,7 @@ class _MyHomePageState extends State<MyHomePage> {
               '$_counter',
               style: TextStyle(fontSize: 40),
             ),
+            Icon(Icons.plus_one)
           ],
         ),
       ),
