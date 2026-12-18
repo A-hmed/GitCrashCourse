@@ -33,11 +33,11 @@ class MyHomePage extends StatefulWidget {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
+  int _counter = 1;
 
   void _incrementCounter() {
     setState(() {
-      _counter++;
+      _counter--;
     });
   }
 
@@ -65,8 +65,8 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add, color: Colors.blue,),
+        tooltip: 'Decrement',
+        child: const Icon(Icons.minimize, color: Colors.blue,),
       ), // This trailing comma makes auto-formatting nicer for build methods.
     );
   }
