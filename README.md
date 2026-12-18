@@ -4,7 +4,7 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is made for route students teaching them git basics.
 
 A few resources to get you started if this is your first Flutter project:
 
